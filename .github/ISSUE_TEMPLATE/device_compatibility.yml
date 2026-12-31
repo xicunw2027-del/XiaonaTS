@@ -1,0 +1,39 @@
+name: 🚗 车机适配实测反馈
+description: 提交你的车机型号、安卓版本与实测体验，帮助更多车友参考
+title: "[适配反馈] 车机型号："
+labels: ["compatibility"]
+body:
+  - type: input
+    id: headunit
+    attributes:
+      label: 车机型号 / 方案
+      placeholder: 例如：TS18（8581）/ 方易通 7862 / 掌讯 / 鼎微
+    validations:
+      required: true
+  - type: input
+    id: android_version
+    attributes:
+      label: 安卓版本 & 架构
+      placeholder: 例如：Android 10 (arm64-v8a) / Android 8.1 (armeabi-v7a)
+    validations:
+      required: true
+  - type: input
+    id: amap_version
+    attributes:
+      label: 高德地图车机版版本
+      placeholder: 例如：高德车机版 v7.5 / v8.1 共存版
+  - type: dropdown
+    id: status
+    attributes:
+      label: 整体可用状态
+      options:
+        - ✅ 完美可用（唤醒 + 导航 + 选点正常）
+        - ⚠️ 基本可用（存在小问题，见下方说明）
+        - ❌ 无法正常使用
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 实测体验与补充说明
+      placeholder: 例如：熄屏快启是否正常、放歌时唤醒表现、是否有自带语音冲突等

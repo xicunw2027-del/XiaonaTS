@@ -1,0 +1,19 @@
+name: 💡 功能建议 (Feature Request)
+description: 希望新增哪些车机导航口令或实用小功能？
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      placeholder: 开车时在什么情况下需要这个功能？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的功能或语音口令
+      placeholder: 例如：希望支持「沿途充电站」「导航静音」「下一首」等
+    validations:
+      required: true

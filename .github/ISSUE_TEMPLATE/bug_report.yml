@@ -1,0 +1,31 @@
+name: 🐛 问题反馈 (Bug Report)
+description: 报告唤醒失败、闪退、高德无响应或悬浮窗异常等问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: app_version
+    attributes:
+      label: 小娜语音助手版本
+      placeholder: 例如：v0.1.77-map (arm64-v8a)
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 车机型号 & 安卓版本
+      placeholder: 例如：TS18 / Android 10
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: 请描述遇到什么问题、操作步骤以及屏幕上的提示文字
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      placeholder: 你期望它怎样工作？

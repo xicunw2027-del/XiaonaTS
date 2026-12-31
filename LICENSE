@@ -1,0 +1,21 @@
+XiaonaTS (小娜语音助手) Binary Distribution & Documentation License
+
+Copyright (c) 2026 XiaonaTS
+
+1. Binary Distribution Terms
+   - The compiled APK packages distributed via GitHub Releases and https://donen.cn/XiaonaTS/
+     are provided free of charge for personal, non-commercial use on Android car headunits.
+   - Source code of XiaonaTS is NOT open-sourced in this repository.
+   - You may share links to the official download page or GitHub Releases. Repackaging,
+     reselling, tampering with APK signatures, or commercial redistribution without explicit
+     permission from the author is prohibited.
+
+2. Disclaimer
+   - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+   - Always prioritize road safety and comply with local traffic regulations while driving.
+
+3. Third-Party Open-Source Acknowledgments
+   This application incorporates or references the following open-source projects:
+   - voicute/onnx-wakeword — MIT License (Copyright (c) 2026 Voicute)
+   - ONNX Runtime — MIT License (Copyright (c) Microsoft Corporation)
+   - OkHttp — Apache License 2.0 (Copyright (c) Square, Inc.)
